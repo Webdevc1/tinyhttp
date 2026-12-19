@@ -1,0 +1,12 @@
+[project]
+name = "tinyhttp"
+version = "0.1.0"
+description = "An HTTP/1.1 server on raw sockets with an event loop, plus a load balancer, in pure Python"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+tinyhttp-lb = "tinyhttp.balancer:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
